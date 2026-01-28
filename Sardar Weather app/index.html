@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sardar Weather App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg"></div>
+
+  <div class="container">
+    <div class="card">
+      <h1>☁️ Sardar Weather</h1>
+
+      <div class="search">
+        <input type="text" id="cityInput" placeholder="Search any city on Earth..." />
+        <button onclick="getWeather()">Go</button>
+      </div>
+
+      <div class="weather" id="weatherCard">
+        <h2 id="cityName"></h2>
+        <img id="icon" />
+        <h3 id="temp"></h3>
+        <p id="condition"></p>
+
+        <div class="info">
+          <div id="humidity"></div>
+          <div id="wind"></div>
+          <div id="feels"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
